@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.png">
+    <link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css"
+		/>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
+</head>
+<body>
+    
+    <div class="container">
+        <h2 class="heading">Random Password Generator</h2>
+
+        <div class="inputBox">
+            <input type="text" name="" id="password" readonly="" placeholder="Generated Password">
+            <input type="number" id="length" min="8" max="50" placeholder="Enter Number of Characters">
+            <label><input type="checkbox" id="lowercase" checked>LowerCase(a-z)</label>
+            <label><input type="checkbox" id="uppercase" checked>UpperCase(A-Z)</label>
+            <label><input type="checkbox" id="symbols" checked>Symbols(@-*)</label>
+            <label><input type="checkbox" id="numbers" checked>Number(0-9)</label>
+        </div>
+
+        <button id="copy-btn" onclick="copyPassword();">Copy Password</button>
+        <button id="btn" onclick="getPassword();">Generate Password</button>
+    </div>
+
+    <footer>
+        <p>Make it for fun!!</p>
+        <p>Following 30daysOfJavascript by Swapnil Srivastava</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
